@@ -1,5 +1,5 @@
 # Coursera-Developing-AI-Applications-with-Python-and-Flask
-Developing AI Applications with Python and Flask
+Final Project
 # Emotion Detector Application
 
 An AI-based web application developed in Python using the Flask framework and the IBM Watson NLP library. This application analyzes user-provided text to detect underlying emotions (anger, disgust, fear, joy, and sadness) and highlights the dominant emotion.
